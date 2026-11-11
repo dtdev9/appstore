@@ -53,7 +53,6 @@ ios/fastlane/Preview.html
 ios/fastlane/screenshots
 
 android/keystores/release.*
-.env
 config.env.js
 GeneratedDotEnv.m
 GeneratedInfoPlistDotEnv.h
@@ -61,3 +60,4 @@ GeneratedInfoPlistDotEnv.h
 sentry.properties
 GoogleService-Info.plist
 .envrc
+config.bat

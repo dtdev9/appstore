@@ -8,7 +8,7 @@
   "scripts": {
     "postinstall": "sh ./scripts/postinstall.sh",
     "reload-env": "sh ./scripts/dotenv.sh",
-    "start": "node node_modules/react-native/local-cli/cli.js start",
+    "start": "node init && node node_modules/react-native/local-cli/cli.js start",
     "test": "jest",
     "lint": "eslint src",
     "seed": "babel-node ./scripts/seed.js"
